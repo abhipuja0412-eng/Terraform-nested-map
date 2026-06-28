@@ -1,0 +1,13 @@
+# Terraform
+**/.terraform/*
+**/*.tfstate
+**/*.tfstate.*
+**/.terraform.lock.hcl
+
+# # Variables
+# *.tfvars
+# *.tfvars.json
+
+# Plans
+*.tfplan
+*.plan
